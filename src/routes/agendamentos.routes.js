@@ -1,0 +1,1 @@
+const express=require('express');const router=express.Router();const {listar,criar,listarPorPet}=require('../controllers/agendamentosController');router.get('/agendamentos',listar);router.post('/agendamentos',criar);router.get('/pets/:id/agendamentos',listarPorPet);module.exports=router;
